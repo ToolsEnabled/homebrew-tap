@@ -12,18 +12,18 @@ class Teharness < Formula
   on_macos do
     on_arm do
       url "https://toolsenabled.ai/download/teharness/0.4.0/TEHarness-0.4.0-macos-arm64.tar.gz"
-      sha256 "d61f323715f1fc881dc196840650bcc216659e215cd175caaaa60c2de4b7dd52"
+      sha256 "02adbc0f65e58e8a9e852dd2f324897a7f53d7782301d4e9da87865095cb8bd4"
     end
     on_intel do
       url "https://toolsenabled.ai/download/teharness/0.4.0/TEHarness-0.4.0-macos-x64.tar.gz"
-      sha256 "d98c621d7c7c68247d9384bc71bf68df5734075d12bca8850065b46cab9f1d39"
+      sha256 "eceb5592c052c62b9b303f8b6366d1af1ade74f31bb27e4f74f94a0aeda30189"
     end
   end
 
   on_linux do
     on_intel do
       url "https://toolsenabled.ai/download/teharness/0.4.0/TEHarness-0.4.0-linux-x64.tar.gz"
-      sha256 "af97b1fec866717bc26ee8aecb2c1132ae50787b7743d7bb0e2ab4f7242a8ee2"
+      sha256 "fcedbc7aa7082125db76a30c7384e915201e77a5cac2396a4b35b39a93335315"
     end
   end
 
