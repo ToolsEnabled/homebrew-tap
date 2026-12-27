@@ -1,29 +1,29 @@
 # Homebrew formula for ToolsEnabled/homebrew-tap (brew install toolsenabled/tap/teharness).
 # Uses the pinned standalone archives (with bundled OpenJS-notarized Node 24.22.1) and Homebrew
-# Python 3.13 so TEHarness, TESolo, Instance Manager, and Fleet V6 work out of the box on macOS and Linux.
+# Python 3.13 so TEHarness, TESolo, Agent Launcher, and Fleet V6 work out of the box on macOS and Linux.
 class Teharness < Formula
-  desc "Source-available multi-lead terminal agent harness with TESolo, Instance Manager, Fleet V6, TEVault, and Connect"
+  desc "Source-available multi-lead terminal agent harness with TESolo, Agent Launcher, Fleet V6, TEVault, and Connect"
   homepage "https://toolsenabled.ai"
-  version "0.4.1"
+  version "0.4.2"
   license "FSL-1.1-MIT"
 
   depends_on "python@3.13"
 
   on_macos do
     on_arm do
-      url "https://toolsenabled.ai/download/teharness/0.4.1/TEHarness-0.4.1-macos-arm64.tar.gz"
-      sha256 "5ce0d6d4232fde440e85d5440dda34fba76496f233789efccd891c54740adc0a"
+      url "https://toolsenabled.ai/download/teharness/0.4.2/TEHarness-0.4.2-macos-arm64.tar.gz"
+      sha256 "27def10c9374bdfef196ed4068c28698379e8329a13413d3f5a7fdb5453f0b2c"
     end
     on_intel do
-      url "https://toolsenabled.ai/download/teharness/0.4.1/TEHarness-0.4.1-macos-x64.tar.gz"
-      sha256 "bfd0004e34c12d8eb0bfe3c38ee37540b7f0524afe27c193de53439cf172808e"
+      url "https://toolsenabled.ai/download/teharness/0.4.2/TEHarness-0.4.2-macos-x64.tar.gz"
+      sha256 "92a581222c6e90f436019026f4c872a2ae967293f3e0650e4d9416f14dcad1c3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://toolsenabled.ai/download/teharness/0.4.1/TEHarness-0.4.1-linux-x64.tar.gz"
-      sha256 "005b6c3b3c298a576df7026f1ecdd0da0016163a4a8138eb4ebca9beb9ee354e"
+      url "https://toolsenabled.ai/download/teharness/0.4.2/TEHarness-0.4.2-linux-x64.tar.gz"
+      sha256 "b04546bf9b404a1d688da0c2a5735b091c128ce787a0571a8eaa22da0068f3ff"
     end
   end
 
@@ -31,6 +31,7 @@ class Teharness < Formula
     libexec.install Dir["*"]
     bin.install_symlink libexec/"bin/teharness"
     bin.install_symlink libexec/"bin/tesolo"
+    bin.install_symlink libexec/"bin/toolsenabled"
     bin.install_symlink libexec/"bin/instance-manager"
     bin.install_symlink libexec/"bin/te-instance-manager"
   end
